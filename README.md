@@ -1,8 +1,10 @@
-# Creator Timelapse — Windows downloads
+# Creator Capture — Windows downloads
 
-Creator Timelapse is a desktop USB-camera time-lapse recorder for creators and makers.
+Creator Capture is a desktop USB-camera time-lapse recorder for creators and makers.
 
-[Official Windows installers](https://github.com/bsimons80-design/creator-timelapse-releases/releases)
+[**Download Creator Capture for Windows x64 (latest stable version)**](https://github.com/bsimons80-design/creator-timelapse-releases/releases/latest/download/CreatorCapture-Setup-x64.exe)
+
+[Release notes and previous versions](https://github.com/bsimons80-design/creator-timelapse-releases/releases)
 
 This repository hosts release downloads, not the application source. The application source and build pipeline remain private. Windows x64 installers are published here after testing; installed versions check this release feed for newer stable versions.
 
